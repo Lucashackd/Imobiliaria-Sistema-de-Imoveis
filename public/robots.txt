@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Common directories to disallow (optional)
+Disallow: /admin
+Disallow: /login
+
+# Allow specific files
+Allow: /assets/
+Allow: /public/
