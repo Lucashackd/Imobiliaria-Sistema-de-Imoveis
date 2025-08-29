@@ -7,7 +7,7 @@ const Header = () => {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
 
-  const companyLogo = import.meta.env.VITE_PUBLIC_LOGO_URL;
+  const companyLogo = import.meta.env.VITE_PUBLIC_LOGO_DARK_URL;
   const companyLogoMobile = import.meta.env.VITE_PUBLIC_LOGO_MOBILE_URL;
 
   const toggleMenu = () => {

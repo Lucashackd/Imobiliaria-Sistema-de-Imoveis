@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 const Footer = () => {
   const navigate = useNavigate();
 
-  const companyLogo = import.meta.env.VITE_PUBLIC_LOGO_URL;
+  const companyLogo = import.meta.env.VITE_PUBLIC_LOGO_DARK_URL;
 
   return (
     <div className="bg-slate-800 text-white py-12">
